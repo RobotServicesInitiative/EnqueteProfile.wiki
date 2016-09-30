@@ -1,3 +1,3 @@
 Welcome to the EnqueteProfile wiki!
 
-![EnqueteProfile](images/EnqueteProfile.png)
+![EnqueteProfile](wiki/images/EnqueteProfile.png)
