@@ -1,3 +1,3 @@
 Welcome to the EnqueteProfile wiki!
 
-![EnqueteProfile](wiki/images/EnqueteProfile.png)
+![EnqueteProfile](https://github.com/RobotServicesInitiative/EnqueteProfile/wiki/images/EnqueteProfile.png)
